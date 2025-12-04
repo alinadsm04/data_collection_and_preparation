@@ -1,0 +1,882 @@
+[
+    {
+        "name": "ЖК Imran",
+        "address": "ул. Жумекен Нажимеденов, 29",
+        "price_raw": "Цена по запросу",
+        "developer": "Nomad Group",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-imran-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Salman City",
+        "address": "ул. Казыбек би, 41",
+        "price_raw": "от ‍15 925 800 ₸",
+        "developer": "Ulytau Group",
+        "district": "Нура",
+        "link": "https://korter.kz/salman-city-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Altyn Säulet",
+        "address": "ул. Кайым Мухамедханов, 30",
+        "price_raw": "Цена по запросу",
+        "developer": "Ulytau Group",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-altyn-saulet-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Rauda",
+        "address": "просп. Туран, 71",
+        "price_raw": "от ‍20 779 200 ₸",
+        "developer": "Isma Invest",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-rauda-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Tasty",
+        "address": "ул. Мухамеджан Тынышбайулы, стр. 6",
+        "price_raw": "Цена по запросу",
+        "developer": "Beles",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-tasty-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Фирдаус",
+        "address": "ул. Ахмет Байтурсынулы, 18",
+        "price_raw": "от ‍16 280 000 ₸",
+        "developer": "Beles",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D1%84%D0%B8%D1%80%D0%B4%D0%B0%D1%83%D1%81-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Гималай",
+        "address": "ул. Жумекен Нажимеденов, 13/2",
+        "price_raw": "от ‍12 622 500 ₸",
+        "developer": "Beles",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D0%B3%D0%B8%D0%BC%D0%B0%D0%BB%D0%B01-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD"
+    },
+    {
+        "name": "Жилой массив Лесная Поляна",
+        "address": "ул. Лесная Поляна, 1-37",
+        "price_raw": "от ‍10 679 000 ₸",
+        "developer": "Global Expert Development Group",
+        "district": "Косшы",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D0%BB%D0%B5%D1%81%D0%BD%D0%B0%D1%8F-%D0%BF%D0%BE%D0%BB%D1%8F%D0%BD%D0%B0-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Aviator 2",
+        "address": "ул. Арнасай",
+        "price_raw": "от ‍11 337 600 ₸",
+        "developer": "Aiz Qurylys",
+        "district": "Есильский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-aviator-2-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Salt",
+        "address": "ул. Е-779, уч.32",
+        "price_raw": "от ‍21 350 000 ₸",
+        "developer": "Aiva Group",
+        "district": "",
+        "link": "https://korter.kz/%D0%B6%D0%BA-salt-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "GreenLine. Headliner Exclusive",
+        "address": "ул. Толе би, 52, 54, 54/1",
+        "price_raw": "Цена по запросу",
+        "developer": "BI Group",
+        "district": "Нура",
+        "link": "https://korter.kz/greenline-headliner-exclusive-astana"
+    },
+    {
+        "name": "Capital Park. Flowers",
+        "address": "просп. Аль-Фараби, стр. 11/3",
+        "price_raw": "от ‍22 065 370 ₸",
+        "developer": "BI Group",
+        "district": "Есильский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-capital-park-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "Nexpo Classic Style",
+        "address": "ул Турар Рыскулов, 1/1",
+        "price_raw": "Цена по запросу",
+        "developer": "BI Group",
+        "district": "Есильский",
+        "link": "https://korter.kz/nexpo-classic-style-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "Nexpo Trend",
+        "address": "просп. Кабанбай батыра, участок №62А",
+        "price_raw": "от ‍64 284 720 ₸",
+        "developer": "BI Group",
+        "district": "Есильский",
+        "link": "https://korter.kz/nexpo-trend-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "GreenLine. Astra",
+        "address": "ул. Е 796, 1 стр",
+        "price_raw": "Цена по запросу",
+        "developer": "BI Group",
+        "district": "Нура",
+        "link": "https://korter.kz/greenline-astra-astana"
+    },
+    {
+        "name": "MOD Comfort",
+        "address": "ул. Турар Рыскулов, 16, 16/2",
+        "price_raw": "Цена по запросу",
+        "developer": "BI Group",
+        "district": "Есильский",
+        "link": "https://korter.kz/mod-comfort-astana"
+    },
+    {
+        "name": "ЖК Tumar Residence",
+        "address": "просп. Мангилик Ел, 63/1",
+        "price_raw": "Цена по запросу",
+        "developer": "Tumar Group",
+        "district": "Есильский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-tumar-residence-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Sultan Beibarys",
+        "address": "ул. Сыганак / ул. Анет Баба",
+        "price_raw": "Цена по запросу",
+        "developer": "Tumar Group",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-sultan-beibarys-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Muz Tau",
+        "address": "ул. Ахмет Байтурсынулы, 16/3",
+        "price_raw": "от ‍18 274 500 ₸",
+        "developer": "Beles",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D0%BC-%D0%B7%D1%82%D0%B0%D1%83-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Tumar Club",
+        "address": "ул. Анет баба, 4",
+        "price_raw": "от ‍36 839 750 ₸",
+        "developer": "Tumar Group",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-tumar-club-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Uly Dala Park | Life",
+        "address": "ул. Е 908, 24",
+        "price_raw": "Цена по запросу",
+        "developer": "Tumar Group",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-uly-dala-park-life-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Bagystan (позиция 2, 4)",
+        "address": "ул. Е117",
+        "price_raw": "от ‍14 256 000 ₸",
+        "developer": "Шар-Құрылыс",
+        "district": "Есильский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-newline-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Argymaq",
+        "address": "просп. Тауелсиздик / просп. Бауыржан Момышулы",
+        "price_raw": "от ‍30 561 000 ₸",
+        "developer": "Tumar Group",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-argymaq-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Tumar Exclusive",
+        "address": "ул. Аскара Токпанова, стр. 18",
+        "price_raw": "от ‍75 124 500 ₸",
+        "developer": "Tumar Group",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-tumar-exclusive-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Atamura",
+        "address": "ул. Сафуан Шаймерденов, 4/3",
+        "price_raw": "от ‍13 571 000 ₸",
+        "developer": "Jetisu",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-atamura-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Silver",
+        "address": "ул. Кайым Мухамедханов, 45/1",
+        "price_raw": "от ‍7 175 828 ₸",
+        "developer": "Almaty Development Company",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-silver-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК West Side",
+        "address": "ул. Толе би, 35п",
+        "price_raw": "от ‍34 760 000 ₸",
+        "developer": "DDDgroup",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-west-side-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Athletic City",
+        "address": "просп. Улы Дала, 25, 27, 29",
+        "price_raw": "от ‍22 489 500 ₸",
+        "developer": "Tumar Group",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-athletic-city-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Grand Victoria",
+        "address": "ул. Сагадат Нурмагамбетов, 23",
+        "price_raw": "от ‍48 600 000 ₸",
+        "developer": "Шар-Құрылыс",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-grand-victoria-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Evolution",
+        "address": "просп. Туран, уч. №39, блок 1-5",
+        "price_raw": "от ‍32 724 000 ₸",
+        "developer": "BAZIS-А",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-evolution-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Royal Expo Apartments",
+        "address": "просп. Улы Дала, 29",
+        "price_raw": "Цена по запросу",
+        "developer": "NAK",
+        "district": "Есильский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-royal-expo-apartments-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Sancy",
+        "address": "ул. Жумекен Нажимеденов, 39/1",
+        "price_raw": "от ‍14 983 500 ₸",
+        "developer": "Asyl Tas Qala",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-sancy-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Honnete",
+        "address": "просп. Туран, 67",
+        "price_raw": "от ‍21 280 000 ₸",
+        "developer": "The Akan Building",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-honnete-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК River City",
+        "address": "ул. Е538 / ул. Е810",
+        "price_raw": "Цена по запросу",
+        "developer": "Корпорация Орда Строй",
+        "district": "Есильский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-river-city-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Europe City",
+        "address": "ул. Акмешит, 1, блок 1-7",
+        "price_raw": "Цена по запросу",
+        "developer": "Orda Invest",
+        "district": "Есильский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-europe-city-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Akbulak Riviera",
+        "address": "ул. Амман, 21",
+        "price_raw": "от ‍592 880 000 ₸",
+        "developer": "BI Group",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-akbulak-riviera-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Anisa",
+        "address": "ул. Кайым Мухамедханов, 23, 23а",
+        "price_raw": "от ‍34 595 680 ₸",
+        "developer": "SAT-NS",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-anisa-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Green House Premium",
+        "address": "ул. Шамши Калдаяков, 26",
+        "price_raw": "Цена по запросу",
+        "developer": "Тауекел Инжиниринг",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-green-house-premium-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "КГ Уркер",
+        "address": "мкрн Уркер, Кургальжинское шоссе",
+        "price_raw": "от ‍37 500 000 ₸",
+        "developer": "АО Доступное жилье",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%BA%D0%B3-%D1%83%D1%80%D0%BA%D0%B5%D1%80-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Boston Comfort House 2",
+        "address": "шоссе Коргалжын, 104, 108",
+        "price_raw": "Цена по запросу",
+        "developer": "Boston Construction",
+        "district": "Нура",
+        "link": "https://korter.kz/boston-comfort-house-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "КГ Tumar Grand Village",
+        "address": "ул. Фариза Онгарсынова, стр. 1-26",
+        "price_raw": "от ‍107 070 000 ₸",
+        "developer": "Remstroy Almaty",
+        "district": "Есильский",
+        "link": "https://korter.kz/%D0%BA%D0%B3-tumar-grand-village-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК 5 Element",
+        "address": "ул. Шыганак, 3",
+        "price_raw": "от ‍133 650 000 ₸",
+        "developer": "Global Expert Development Group",
+        "district": "Сарыарка",
+        "link": "https://korter.kz/%D0%B6%D0%BA-5-%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Satty Jol",
+        "address": "шоссе Коргалжын, 31",
+        "price_raw": "от ‍11 320 000 ₸",
+        "developer": "STROIKLASS",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-satty-jol-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "МЖК Астана",
+        "address": "ул. Актамберды жырау",
+        "price_raw": "от ‍7 020 000 ₸",
+        "developer": "Pangaea Construction",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%BC%D0%B6%D0%BA-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Техникум 2",
+        "address": "шоссе Коргалжын, 20Б, 20/2",
+        "price_raw": "от ‍31 105 500 ₸",
+        "developer": "АстанаСтройДом",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D1%83%D0%BC-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Bravo Family",
+        "address": "ул. Шамши Калдаяков, 23, 23а, 23/1-2",
+        "price_raw": "от ‍34 088 880 ₸",
+        "developer": "SAT-NS",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-bravo-family-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Даулеткерей",
+        "address": "ул. Даулеткерей, 1а, 3",
+        "price_raw": "от ‍17 920 000 ₸",
+        "developer": "АруАна-21",
+        "district": "Сарыарка",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D0%B4%D0%B0%D1%83%D0%BB%D0%B5%D1%82%D0%BA%D0%B5%D1%80%D0%B5%D0%B9-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Hokkaido",
+        "address": "ул. Кайым Мухамедханов, 49/1",
+        "price_raw": "от ‍10 214 400 ₸",
+        "developer": "STROIKLASS",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-hokkaido-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Highvill Gold Ishim",
+        "address": "ул. Жумекен Нажимеденов, 2",
+        "price_raw": "от ‍127 095 660 ₸",
+        "developer": "Highvill Kazakhstan",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-highvill-gold-ishim-%D0%BD%D1%83%D1%80%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Кристалл 2",
+        "address": "ул. Айтеке би, 9",
+        "price_raw": "от ‍27 504 000 ₸",
+        "developer": "АстанаСтройДом",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D0%BA%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%BB-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК ЖанаАрка",
+        "address": "ул. Кордай, 89",
+        "price_raw": "Цена по запросу",
+        "developer": "Ak Otau Construction",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D0%B6%D0%B0%D0%BD%D0%B0%D0%B0%D1%80%D0%BA%D0%B0-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Asylym",
+        "address": "просп. Мангилик Ел, 30",
+        "price_raw": "от ‍49 017 700 ₸",
+        "developer": "NAK",
+        "district": "Есильский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-asylym-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Adam Armany",
+        "address": "ул. Жумекен Нажимеденов, 40",
+        "price_raw": "Цена по запросу",
+        "developer": "VIP жилье",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-adam-armany-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Oner",
+        "address": "ул. Анет баба, 9, 9/1а-в, 9/2, 9/3",
+        "price_raw": "от ‍27 858 400 ₸",
+        "developer": "Группа компаний Биком",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-oner-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Aq Shanyraq",
+        "address": "ул. Республики, стр., 1/1а",
+        "price_raw": "Цена по запросу",
+        "developer": "Sky Resolution",
+        "district": "Косшы",
+        "link": "https://korter.kz/%D0%B6%D0%BA-aq-shanyraq-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Испанский Дворик",
+        "address": null,
+        "price_raw": "Цена по запросу",
+        "developer": "ТОО OREOL-Group",
+        "district": "Есильский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D0%B8%D1%81%D0%BF%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B8-%D0%B4%D0%B2%D0%BE%D1%80%D0%B8%D0%BA-%D0%BD%D1%83%D1%80%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Әулет",
+        "address": "просп. Ракымжан Кошкарбаев, 48",
+        "price_raw": "от ‍36 406 500 ₸",
+        "developer": "NAK",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D0%B0%D1%83%D0%BB%D0%B5%D1%82-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Hazar",
+        "address": "просп. Мангилик Ел, 62",
+        "price_raw": "от ‍20 697 300 ₸",
+        "developer": "NAK",
+        "district": "Есильский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-hazar-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Tomiris Towers",
+        "address": "просп. Ракымжан Кошкарбаев, 36",
+        "price_raw": "от ‍20 016 969 ₸",
+        "developer": "NAK",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-tomiris-towers-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Asylym Park 1",
+        "address": "ул. Алихан Бокейхан, 18/1",
+        "price_raw": "от ‍24 640 590 ₸",
+        "developer": "NAK",
+        "district": "Есильский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-asylym-park-1-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Medina Tower",
+        "address": "просп. Туран, 56/1",
+        "price_raw": "от ‍32 200 000 ₸",
+        "developer": "Титан Строй КЗ",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-medina-tower-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Inju Promenade",
+        "address": "ул. Жумекен Нажимеденов, 5",
+        "price_raw": "от ‍20 680 000 ₸",
+        "developer": "Grey Plaza Holding",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-inju-promenade-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "Таунхаусы Nura Elite",
+        "address": "ул. Ерлик, 33 стр",
+        "price_raw": "от ‍75 000 000 ₸",
+        "developer": "MM Group",
+        "district": "Есильский",
+        "link": "https://korter.kz/nura-elite-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Мирадж",
+        "address": "ул. Кайым Мухамедханов, 25",
+        "price_raw": "Цена по запросу",
+        "developer": "ТОО Дилан-Куш",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%BC%D0%B6%D0%BA-%D0%BC%D0%B8%D1%80%D0%B0%D0%B4%D0%B6-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Столичный 2",
+        "address": "просп. Абая, 10",
+        "price_raw": "от ‍27 694 800 ₸",
+        "developer": "Meridian Stroy LTD",
+        "district": "Сарыарка",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D1%81%D1%82%D0%BE%D0%BB%D0%B8%D1%87%D0%BD%D1%8B%D0%B9-2-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Istanbul",
+        "address": "ул. Баян сулу, 42",
+        "price_raw": "от ‍45 532 500 ₸",
+        "developer": "A-Group Development",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-istanbul-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "VIP городок Saranda",
+        "address": "VIP-городок Saranda",
+        "price_raw": "от ‍86 499 900 ₸",
+        "developer": "Mabetex Group",
+        "district": "Есильский",
+        "link": "https://korter.kz/saranda-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "Апарт-отель YE`S Астана",
+        "address": "ул. Туркестан, 16",
+        "price_raw": "Цена по запросу",
+        "developer": "QZ Apartmens",
+        "district": "Есильский",
+        "link": "https://korter.kz/%D0%B0%D0%BF%D0%B0%D1%80%D1%82-%D0%BE%D1%82%D0%B5%D0%BB%D1%8C-ye-s-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "Коттеджный городок Forest Park Village",
+        "address": "ул. Е-321, 1",
+        "price_raw": "от ‍315 600 000 ₸",
+        "developer": "Forest Park Development,  ",
+        "district": "Есильский",
+        "link": "https://korter.kz/forest-park-village-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Inju Ansar",
+        "address": "просп. Ракымжан Кошкарбаев, 52",
+        "price_raw": "от ‍17 311 500 ₸",
+        "developer": "Группа компаний Inju,  ",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-inju-ansar-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Miami",
+        "address": "ул. Сыганак, 13",
+        "price_raw": "от ‍36 740 000 ₸",
+        "developer": "A-Group Development",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-miami-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК ArmanTau Comfort 2",
+        "address": "ул. Ахмет Байтурсынулы, 20",
+        "price_raw": "от ‍22 304 000 ₸",
+        "developer": "Aizia Invest",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-armantau-comfort-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Жулдыз",
+        "address": "ул. А 91, 16",
+        "price_raw": "от ‍33 271 300 ₸",
+        "developer": "Aman Building Company",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D0%B6%D1%83%D0%BB%D0%B4%D1%8B%D0%B7-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Целиноград 4",
+        "address": "ул. Кенжебек Кумисбеков, 9а",
+        "price_raw": "от ‍18 585 000 ₸",
+        "developer": "АстанаСтройДом",
+        "district": "Сарыарка",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D1%86%D0%B5%D0%BB%D0%B8%D0%BD%D0%BE%D0%B3%D1%80%D0%B0%D0%B4-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Бейбарыс",
+        "address": "ул. Жумекен Нажимеденов, 34",
+        "price_raw": "Цена по запросу",
+        "developer": "АстанаДорИндустрия",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D0%B1%D0%B5%D0%B9%D0%B1%D0%B0%D1%80%D1%8B%D1%81-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Inju City",
+        "address": "ул. Илияс Омаров, 19, 19/1, 21/1",
+        "price_raw": "от ‍17 505 000 ₸",
+        "developer": "Группа компаний Inju",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-inju-city-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Geneva",
+        "address": "ул. Калдаякова / ул. А52 / ул. 60",
+        "price_raw": "от ‍15 750 000 ₸",
+        "developer": "G-Park",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-geneva-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК The One",
+        "address": "ул. Динмухамеда Кунаева, стр. 8а",
+        "price_raw": "от ‍185 467 400 ₸",
+        "developer": "BAZIS-А",
+        "district": "Есильский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-sky-park-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Koktal Apartments",
+        "address": "ул. Ардагерлер, 38/3",
+        "price_raw": "от ‍22 844 655 ₸",
+        "developer": "Alpaut Group,  ",
+        "district": "Сарыарка",
+        "link": "https://korter.kz/%D0%B6%D0%BA-koktal-apartments-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Aq-Jol",
+        "address": "просп. Кабанбай батыр, 107",
+        "price_raw": "от ‍9 000 000 ₸",
+        "developer": "Астана Даму 2030",
+        "district": "Есильский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D0%B0%D0%BA%D0%B6%D0%BE%D0%BB-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Kerey Comfort",
+        "address": "ул. Е-410, Е-428, Е-429",
+        "price_raw": "Цена по запросу",
+        "developer": "Алуа-Строй",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-kerey-comfort-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Raiymbek",
+        "address": "ул. Райымбек батыр, 54",
+        "price_raw": "от ‍48 291 600 ₸",
+        "developer": "Ел Курылыс 2020",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-raiymbek-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Onyx Comfort",
+        "address": "ул. Е-128, 5",
+        "price_raw": "от ‍11 017 600 ₸",
+        "developer": "ДФБ Onyx KZ",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-onyx-comfort-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Kokshebel",
+        "address": "ул. Шаймердена Косшыгулулы, 15",
+        "price_raw": "от ‍17 954 000 ₸",
+        "developer": "Seed Development",
+        "district": "Сарыарка",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D0%BA%D0%BE%D0%BA%D1%88%D0%B5%D0%B1%D0%B5%D0%BB%D1%8C-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Madi",
+        "address": "ул. Сыганак, 9",
+        "price_raw": "от ‍19 350 000 ₸",
+        "developer": "Mabex Trade LTD",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-madi-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Auen",
+        "address": "ул. Алиби Жангельдин, 14",
+        "price_raw": "Цена по запросу",
+        "developer": "Tevis Group",
+        "district": "Сарыарка",
+        "link": "https://korter.kz/%D0%B6%D0%BA-auen-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Kerim",
+        "address": "ул. А. Байтурсынова / ул. А-62",
+        "price_raw": "от ‍13 029 300 ₸",
+        "developer": "Asau Group",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-kerim-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Shugyla",
+        "address": "ул. Казыбек би, 19",
+        "price_raw": "от ‍23 210 000 ₸",
+        "developer": "Rost Invest 1",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-shugyla-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Azure",
+        "address": "просп. Тауелсиздик, уч. 60",
+        "price_raw": "Цена по запросу",
+        "developer": "Qazaq Stroy",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-azure-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК A-City",
+        "address": "ул. Жургенова / ул. Байтурсынова",
+        "price_raw": "Цена по запросу",
+        "developer": "Qazaq Stroy",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-a-city-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Zurich",
+        "address": "ул. Жумекен Нажимеденов, 38",
+        "price_raw": "от ‍14 581 300 ₸",
+        "developer": "G-Park",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-zurich-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Молодежный",
+        "address": "ул. Жумекен Нажимеденов, 52",
+        "price_raw": "от ‍15 920 000 ₸",
+        "developer": "Биназ,  ",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D0%BC%D0%BE%D0%BB%D0%BE%D0%B4%D0%B5%D0%B6%D0%BD%D1%8B%D0%B8-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Dream Park",
+        "address": "ул. Республики, 91",
+        "price_raw": "от ‍8 078 200 ₸",
+        "developer": "Алтын Ұя 2021",
+        "district": "Косшы",
+        "link": "https://korter.kz/%D0%B6%D0%BA-dream-park-%D0%BA%D0%BE%D1%81%D1%88%D1%8B"
+    },
+    {
+        "name": "ЖК Amal'",
+        "address": "ул. Бухар жырау, 34б",
+        "price_raw": "от ‍15 909 600 ₸",
+        "developer": "ЖСК Amal House",
+        "district": "Есильский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-amal-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Q-Way",
+        "address": "ул. А62 / ул. А91",
+        "price_raw": "от ‍13 447 000 ₸",
+        "developer": "Qamqor Qurylys",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-q-way-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Aruna City",
+        "address": "ул. Култегин, 23",
+        "price_raw": "от ‍19 800 000 ₸",
+        "developer": "ТОО Lake House 1",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-aruna-city-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Arti7",
+        "address": "просп. Мангилик Ел, Е496",
+        "price_raw": "Цена по запросу",
+        "developer": "Sabio Construction",
+        "district": "Есильский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-arti7-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Turan Palace",
+        "address": "просп. Туран, 83/1",
+        "price_raw": "от ‍15 611 400 ₸",
+        "developer": "Safi-K Group",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-turan-palace-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Амирель",
+        "address": "улица А 102, 1",
+        "price_raw": "от ‍9 772 800 ₸",
+        "developer": "ТОО Монтаж и К 2022",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D0%B0%D0%BC%D0%B8%D1%80%D0%B5%D0%BB%D1%8C-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Eco Park",
+        "address": "ул. Сыганак / ул. Казбек би (ул. Е102)",
+        "price_raw": "от ‍26 345 940 ₸",
+        "developer": "NAK",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-eco-park-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Яссауи",
+        "address": "просп. Кабанбай батыр, 63",
+        "price_raw": "от ‍17 052 200 ₸",
+        "developer": "Aizia Invest",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D1%8F%D1%81%D1%81%D0%B0%D1%83%D0%B8-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Парус",
+        "address": "ул. Майлина, 6",
+        "price_raw": "от ‍20 067 600 ₸",
+        "developer": "Акмоластрой",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D0%BF%D0%B0%D1%80%D1%83%D1%81-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Four Seasons",
+        "address": "просп. Туран, уч. №39",
+        "price_raw": "от ‍27 876 800 ₸",
+        "developer": "SAT-NS",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-four-seasons-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Атмосфера-2",
+        "address": "ул. Илияс Омаров, 31/1",
+        "price_raw": "от ‍13 136 200 ₸",
+        "developer": "Open Development",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-%D0%B0%D1%82%D0%BC%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0-2-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD"
+    },
+    {
+        "name": "ЖК Aisar",
+        "address": "ул. Е-321, 4, 6, 6/2, 6/3",
+        "price_raw": "от ‍23 234 200 ₸",
+        "developer": "BI Group",
+        "district": "Есильский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-aisar-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Golden Residence",
+        "address": "ул. Сагадата Нурмагамбетова, 32/1",
+        "price_raw": "от ‍70 822 500 ₸",
+        "developer": "Асем Кала",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-golden-residence-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Burabay 2",
+        "address": "ул. Сафуан Шаймерденов, 4/8",
+        "price_raw": "от ‍16 189 500 ₸",
+        "developer": "ASTI Group",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-burabay-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Safia",
+        "address": null,
+        "price_raw": "Цена по запросу",
+        "developer": "Nur-Ali",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-safia-%D0%BD%D1%83%D1%80-%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Shyngys",
+        "address": "ул. Е-429, 6, 8",
+        "price_raw": "от ‍19 823 280 ₸",
+        "developer": "Bastau Build Group",
+        "district": "Нура",
+        "link": "https://korter.kz/%D0%B6%D0%BA-shyngys-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    },
+    {
+        "name": "ЖК Yrys",
+        "address": "трасса Астана-Караганда, 4/3",
+        "price_raw": "от ‍18 328 500 ₸",
+        "developer": "The Akan Building",
+        "district": "Алматинский",
+        "link": "https://korter.kz/%D0%B6%D0%BA-yrys-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+    }
+]
